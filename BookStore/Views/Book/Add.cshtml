@@ -1,0 +1,41 @@
+﻿@using BookStore.Models
+
+@model AddBook
+
+
+<h2 class="mb-4">Dodaj nowa ksiazke</h2>
+
+<form asp-controller="Book" asp-action="Add" method="post" class="p-4 border rounded-3 shadow-sm bg-light">
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label fw-bold">Tytuł</label>
+        <input asp-for="Title" class="form-control" placeholder="Wpisz tytuł ksiązki" required />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Author" class="form-label fw-bold">Tytul</label>
+        <textarea asp-for="Author" class="form-control" rows="3" placeholder="Autor ksiazki"></textarea>
+        <span asp-validation-for="Author" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="RealeaseDate" class="form-label fw-bold">Data wydania</label>
+        <input asp-for="RealeaseDate" type="date" class="form-control" />
+        <span asp-validation-for="RealeaseDate" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ISBN" class="form-label fw-bold">ISBN</label>
+        <input asp-for="ISBN" class="form-control" placeholder="Podaj ISBN" required />
+        <span asp-validation-for="ISBN" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Pages" class="form-label fw-bold">Liczba stron</label>
+        <input asp-for="Pages" class="form-control" placeholder="Podaj Liczbe stron" required />
+        <span asp-validation-for="Pages" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary shadow-sm">💾 Zapisz</button>
+    <a asp-controller="Movies" asp-action="Index" class="btn btn-secondary ms-2">↩ Powrót</a>
+</form>

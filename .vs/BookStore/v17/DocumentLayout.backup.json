@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matib\\source\\repos\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\models\\addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\models\\addbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\views\\book\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\book\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|c:\\users\\matib\\source\\repos\\bookstore\\bookstore\\views\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2265D8CA-6206-44CB-BEB2-613A183B10CC}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Book\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Book\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Book\\Edit.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Book\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADMAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T12:54:40.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T12:52:48.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T12:47:55.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BookStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BookStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:43:27.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Program.cs",
+              "RelativeDocumentMoniker": "BookStore\\Program.cs",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Program.cs",
+              "RelativeToolTip": "BookStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:41:36.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Edit.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T12:32:12.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Book\\Add.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Book\\Add.cshtml",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Views\\Book\\Add.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Book\\Add.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T12:21:23.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddBook.cs",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Models\\AddBook.cs",
+              "RelativeDocumentMoniker": "BookStore\\Models\\AddBook.cs",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Models\\AddBook.cs",
+              "RelativeToolTip": "BookStore\\Models\\AddBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:20:05.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "BookStore\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\matib\\source\\repos\\BookStore\\BookStore\\Controllers\\BookController.cs",
+              "RelativeToolTip": "BookStore\\Controllers\\BookController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAiwE8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T12:08:15.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+﻿@using BookStore.Models.Entities
+
+@model IEnumerable<Book>
+
+<h2 class="mb-4">Lista ksiazek</h2>
+
+@if (Model != null && Model.Any())
+{
+    <table class="table table-hover table-striped table-bordered shadow rounded-3">
+        <thead class="table-primary">
+            <tr>
+                <th class="text-center">#</th>
+                <th>Tytuł</th>
+                <th>Autor</th>
+                <th>Data dodania</th>
+                <th>ISBN</th>
+                <th>Liczba stron</th>
+                <th class="text-center">Akcje</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var book in Model)
+            {
+                <tr>
+                    <td class="text-center fw-bold">@book.Id</td>
+                    <td class="align-middle">@book.Title</td>
+                    <td class="align-middle">@book.Author</td>
+                    <td class="align-middle">@book.RealeaseDate.ToString("yyyy-MM-dd")</td>
+                    <td class="align-middle">@book.ISBN</td>
+                    <td class="align-middle">@book.Pages</td>
+                    <td class="text-center">
+                        <a asp-controller="Book" asp-action="Edit" asp-route-id="@book.Id"
+                           class="btn btn-sm btn-warning shadow-sm">
+                            Edytuj
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info shadow-sm">
+        Brak książek do wyświetlenia.
+    </div>
+}
